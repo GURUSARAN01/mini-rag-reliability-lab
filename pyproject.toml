@@ -1,0 +1,17 @@
+[project]
+name = "mini-rag-reliability-lab"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastapi>=0.141.1",
+    "google-genai>=2.20.0",
+    "pypdf>=6.16.2",
+    "python-dotenv>=1.2.3",
+    "uvicorn[standard]>=0.52.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]

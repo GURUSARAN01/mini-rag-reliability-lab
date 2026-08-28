@@ -1,0 +1,52 @@
+[
+  {
+    "question": "How does the transformer architecture use self-attention, and why does that help language models process text efficiently?",
+    "expected_page": 21,
+    "expected_keywords": ["self-attention", "transformer", "parallel"]
+  },
+  {
+    "question": "Why are vector embeddings useful for representing and searching natural-language data?",
+    "expected_page": 22,
+    "expected_keywords": ["vector", "similarity", "natural language"]
+  },
+  {
+    "question": "Which developer tools or frameworks does the book mention for building or experimenting with LLM applications?",
+    "expected_page": 23,
+    "expected_keywords": ["GPT", "Hugging Face", "framework"]
+  },
+  {
+    "question": "What is the first step in the generative AI project lifecycle, and what should be defined at that stage?",
+    "expected_page": 25,
+    "expected_keywords": ["business problem", "use case", "data"]
+  },
+  {
+    "question": "What trade-off does the book describe between using a hosted LLM and deploying an open-source LLM yourself?",
+    "expected_page": 26,
+    "expected_keywords": ["hosted", "open-source", "infrastructure"]
+  },
+  {
+    "question": "What is the difference between zero-shot, one-shot, and few-shot prompting?",
+    "expected_page": 29,
+    "expected_keywords": ["zero-shot", "one-shot", "few-shot"]
+  },
+  {
+    "question": "What is in-context learning, and how can private or proprietary data improve an LLM for a specific domain?",
+    "expected_page": 29,
+    "expected_keywords": ["context", "private data", "domain"]
+  },
+  {
+    "question": "What is reinforcement learning from human feedback (RLHF) used for when adapting an LLM?",
+    "expected_page": 31,
+    "expected_keywords": ["human feedback", "preferences", "harmful"]
+  },
+  {
+    "question": "Why does the book say a vector database is useful in an LLM application?",
+    "expected_page": 31,
+    "expected_keywords": ["vector embeddings", "storage", "semantically"]
+  },
+  {
+    "question": "What is semantic caching, and how can it improve the performance of an AI application?",
+    "expected_page": 36,
+    "expected_keywords": ["semantic", "cache", "response"]
+  }
+]
