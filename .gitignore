@@ -3,5 +3,7 @@
 __pycache__/
 *.pyc
 
-data/documents/
 chroma_db/
+
+data/documents/*
+!data/documents/.gitkeep
